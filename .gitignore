@@ -1,0 +1,15 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Large binaries
+*.dll
+
+# Temp / media
+*.mp3
+backend/temp_*.mp3
+
+# OS
+.DS_Store
